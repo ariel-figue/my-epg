@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-08T19:36:19.600623+00:00",
+  "generated_utc": "2026-12-09T22:32:15.999999+00:00",
   "requested_days": 7,
-  "playlist_unique_ids": 1532,
-  "matched_channels": 374,
-  "coverage_percent": 24.4,
-  "programs": 7631,
+  "playlist_unique_ids": 1533,
+  "matched_channels": 372,
+  "coverage_percent": 24.3,
+  "programs": 7432,
   "sources": [
     {
       "source": "PlutoTV/us",
@@ -12,7 +12,7 @@
     },
     {
       "source": "Plex/us",
-      "matched_channels": 148
+      "matched_channels": 147
     },
     {
       "source": "Roku/all",
@@ -32,1880 +32,1869 @@
     }
   ],
   "channels": {
+    "24HourFreeMovies.us@SD": {
+      "source": "Plex/us",
+      "programs": 2,
+      "through_utc": "2026-12-10T01:43:18+00:00"
+    },
     "48Hours.us@US": {
       "source": "Roku/all",
-      "programs": 70,
-      "through_utc": "2026-12-11T17:32:00+00:00"
+      "programs": 68,
+      "through_utc": "2026-12-12T20:38:00+00:00"
     },
     "50CentAction.us@SD": {
       "source": "Plex/us",
-      "programs": 2,
-      "through_utc": "2026-12-08T22:22:15+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-09T22:41:14+00:00"
     },
     "70sCinema.us@SD": {
       "source": "PlutoTV/us",
       "programs": 7,
-      "through_utc": "2026-12-09T10:45:00+00:00"
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "80sRewind.us@SD": {
       "source": "PlutoTV/us",
       "programs": 7,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "through_utc": "2026-12-10T13:45:00+00:00"
     },
     "90sThrowback.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "programs": 7,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "ACCDigitalNetwork.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T00:30:00+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T02:30:00+00:00"
     },
     "ALLBLKGems.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 21,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 20,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "AMCThrillers.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T00:48:00+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T00:32:00+00:00"
     },
     "AMCenEspanol.us@SD": {
-      "source": "Roku/all",
-      "programs": 78,
-      "through_utc": "2026-12-11T17:02:43+00:00"
+      "source": "Plex/us",
+      "programs": 2,
+      "through_utc": "2026-12-10T00:24:00+00:00"
     },
     "AcapulcoShore.us@US": {
       "source": "PlutoTV/us",
       "programs": 13,
-      "through_utc": "2026-12-09T10:15:00+00:00"
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "AccuWeatherNOW.us@SD": {
       "source": "Plex/us",
-      "programs": 2,
-      "through_utc": "2026-12-09T01:00:00+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T01:00:00+00:00"
     },
     "AfroLandTV.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-08T23:45:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T02:45:00+00:00"
     },
     "AllRealitybyWEtv.us@SD": {
       "source": "PlutoTV/us",
       "programs": 16,
-      "through_utc": "2026-12-09T09:28:00+00:00"
+      "through_utc": "2026-12-10T12:38:00+00:00"
     },
     "AllWeddingsWEtv.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:23:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:38:00+00:00"
     },
     "AlwaysFunnyVideos.us@SD": {
       "source": "Roku/all",
-      "programs": 132,
-      "through_utc": "2026-12-11T17:00:19+00:00"
+      "programs": 133,
+      "through_utc": "2026-12-12T20:15:10+00:00"
     },
     "AmericasTestKitchen.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 28,
-      "through_utc": "2026-12-09T09:23:48+00:00"
+      "programs": 27,
+      "through_utc": "2026-12-10T12:03:32+00:00"
     },
     "AmericasVoice.us@SD": {
       "source": "Roku/all",
-      "programs": 53,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 54,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "AmericasVoiceNews.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 13,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 12,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "AngerManagementChannel.us@SD": {
       "source": "Plex/us",
-      "programs": 11,
-      "through_utc": "2026-12-09T00:10:39+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T00:01:25+00:00"
     },
     "AnimationPlus.us@SD": {
       "source": "Plex/us",
-      "programs": 10,
-      "through_utc": "2026-12-09T00:34:36+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T00:02:00+00:00"
     },
     "AnimexHIDIVE.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "AntiquesRoadTrip.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "AntiquesRoadshowUK.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T10:01:00+00:00"
+      "programs": 13,
+      "through_utc": "2026-12-10T12:19:00+00:00"
     },
     "AreWeThereYet.us@SD": {
       "source": "Plex/us",
-      "programs": 12,
-      "through_utc": "2026-12-09T00:07:50+00:00"
+      "programs": 5,
+      "through_utc": "2026-12-10T00:19:56+00:00"
     },
     "AsianCrush.us@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T01:15:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T01:00:00+00:00"
     },
     "AtHomewithFamilyHandyman.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T00:01:37+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:04:37+00:00"
     },
     "BBCEarth.uk@US": {
       "source": "PlutoTV/us",
-      "programs": 17,
-      "through_utc": "2026-12-09T09:10:00+00:00"
+      "programs": 15,
+      "through_utc": "2026-12-10T12:49:00+00:00"
     },
     "BBCFood.us@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T00:18:39+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:09:31+00:00"
     },
     "BBCHomeGarden.us@SD": {
       "source": "Roku/all",
-      "programs": 78,
-      "through_utc": "2026-12-11T17:10:11+00:00"
+      "programs": 82,
+      "through_utc": "2026-12-12T20:39:39+00:00"
     },
     "BETPlutoTV.us@US": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 18,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "BabySharkTV.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 26,
-      "through_utc": "2026-12-09T09:09:00+00:00"
+      "programs": 23,
+      "through_utc": "2026-12-10T12:19:00+00:00"
     },
     "Backstage.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T00:17:48+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T01:40:17+00:00"
     },
     "BarRescue.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "Baywatch.us@US": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T00:39:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:24:00+00:00"
     },
     "BellatorMMA.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T13:45:00+00:00"
     },
     "BestofDrPhil.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 16,
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "BeverlyHillbillies.us@US": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "BilliardTV.us@SD": {
       "source": "Roku/all",
-      "programs": 41,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 46,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "BlackInkCrew.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "BlazeLive.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 10,
-      "through_utc": "2026-12-09T10:00:00+00:00"
-    },
-    "BloombergOriginals.us@SD": {
-      "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-08T23:30:00+00:00"
+      "programs": 11,
+      "through_utc": "2026-12-10T14:00:00+00:00"
     },
     "BloombergTV.us@US": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T01:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T01:00:00+00:00"
     },
     "BlueBloods.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "BounceXL.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 25,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "BratTV.us@SD": {
       "source": "Plex/us",
-      "programs": 8,
-      "through_utc": "2026-12-08T22:57:05+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-09T22:57:05+00:00"
     },
     "BritBoxMysteries.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T09:03:56+00:00"
+      "programs": 14,
+      "through_utc": "2026-12-10T12:51:22+00:00"
     },
     "Buzzr.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 27,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "CBSNews247.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 18,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 20,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsBaltimore.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 23,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsBayArea.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 21,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 23,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "CBSNewsBoston.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 21,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 22,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsChicago.us@SD": {
       "source": "PlutoTV/us",
       "programs": 18,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsColorado.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 17,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 18,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsDetroit.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 21,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 22,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsLosAngeles.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 19,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 22,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "CBSNewsMiami.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 23,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsMinnesota.us@SD": {
       "source": "PlutoTV/us",
       "programs": 18,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsNewYork.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 17,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 16,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsPhilly.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 23,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 24,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsPittsburgh.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 23,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSNewsSacramento.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 20,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 19,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSSportsGolazoNetwork.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 12,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 11,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CBSSportsHQ.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T17:00:00+00:00"
+      "programs": 7,
+      "through_utc": "2026-12-10T17:00:00+00:00"
     },
     "CMTEqualPlay.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CNNHeadlines.us@SD": {
       "source": "Roku/all",
       "programs": 70,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "CSI.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "CSIenespanol.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "CampSpoopy.us@SD": {
       "source": "Plex/us",
       "programs": 1,
-      "through_utc": "2026-12-08T23:00:00+00:00"
+      "through_utc": "2026-12-10T02:00:00+00:00"
     },
     "CarsTV.us@SD": {
       "source": "SamsungTVPlus/us",
       "programs": 7,
-      "through_utc": "2026-12-09T02:00:00+00:00"
+      "through_utc": "2026-12-10T05:00:00+00:00"
     },
     "CelebrityNameGame.us@SD": {
       "source": "Plex/us",
-      "programs": 12,
-      "through_utc": "2026-12-09T00:02:21+00:00"
+      "programs": 5,
+      "through_utc": "2026-12-10T00:10:54+00:00"
     },
     "CheddarNews.us@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "CineAdrenalina.us@SD": {
       "source": "PlutoTV/us",
       "programs": 7,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "through_utc": "2026-12-10T13:30:00+00:00"
     },
     "CineAmor.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T11:15:00+00:00"
+      "programs": 8,
+      "through_utc": "2026-12-10T13:45:00+00:00"
     },
     "CinePremiere.us@SD": {
       "source": "PlutoTV/us",
       "programs": 6,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:45:00+00:00"
     },
     "CineRomantico.us@SD": {
       "source": "Plex/us",
       "programs": 2,
-      "through_utc": "2026-12-08T23:00:00+00:00"
+      "through_utc": "2026-12-10T00:52:16+00:00"
     },
     "CineTerror.us@US": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T10:45:00+00:00"
+      "programs": 8,
+      "through_utc": "2026-12-10T13:45:00+00:00"
     },
     "Cinevault80s.us@SD": {
       "source": "SamsungTVPlus/us",
       "programs": 4,
-      "through_utc": "2026-12-09T02:36:32+00:00"
+      "through_utc": "2026-12-10T05:59:33+00:00"
     },
     "CinevaultWesterns.us@SD": {
       "source": "Roku/all",
       "programs": 44,
-      "through_utc": "2026-12-11T17:30:05+00:00"
+      "through_utc": "2026-12-12T21:00:03+00:00"
     },
     "Circle.us@SD": {
       "source": "Roku/all",
-      "programs": 83,
-      "through_utc": "2026-12-11T17:14:00+00:00"
+      "programs": 86,
+      "through_utc": "2026-12-12T20:44:00+00:00"
     },
     "Clarity4K.us@SD": {
       "source": "SamsungTVPlus/us",
       "programs": 7,
-      "through_utc": "2026-12-09T02:13:05+00:00"
+      "through_utc": "2026-12-10T04:43:22+00:00"
     },
     "ClassicMoviesChannel.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T10:45:00+00:00"
+      "programs": 7,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "ClassicTVComedy.us@SD": {
       "source": "PlutoTV/us",
       "programs": 27,
-      "through_utc": "2026-12-09T09:00:48+00:00"
+      "through_utc": "2026-12-10T12:00:48+00:00"
     },
     "ClassicTVDrama.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "ClassicTVFamilies.us@US": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "Classica.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 10,
-      "through_utc": "2026-12-09T09:42:00+00:00"
+      "programs": 9,
+      "through_utc": "2026-12-10T12:04:00+00:00"
     },
     "ColdCaseFiles.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T17:00:00+00:00"
     },
     "ComedyCentralPlutoTV.us@US": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "ComedyCentralenEspanol.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 24,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "ComedyDynamics.us@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T00:38:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:29:00+00:00"
     },
     "Cops.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "CourtTV.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "Crime360.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 20,
+      "through_utc": "2026-12-10T12:29:00+00:00"
     },
     "CrimenesImperfectos.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "Crunchyroll.us@SD": {
       "source": "Roku/all",
       "programs": 139,
-      "through_utc": "2026-12-11T17:00:42+00:00"
+      "through_utc": "2026-12-12T20:00:50+00:00"
     },
     "CuriosityNOW.de@EN": {
       "source": "Plex/us",
       "programs": 1,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "through_utc": "2026-12-10T00:01:00+00:00"
     },
     "DangerTV.us@SD": {
       "source": "Roku/all",
       "programs": 114,
-      "through_utc": "2026-12-11T17:28:51+00:00"
+      "through_utc": "2026-12-12T20:30:00+00:00"
     },
     "DarkMatterTV.us@SD": {
       "source": "Plex/us",
       "programs": 2,
-      "through_utc": "2026-12-08T22:35:33+00:00"
+      "through_utc": "2026-12-10T00:59:27+00:00"
     },
     "Dateline247.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T10:30:00+00:00"
+      "programs": 12,
+      "through_utc": "2026-12-10T12:04:00+00:00"
     },
     "DealorNoDeal.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "programs": 13,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "Degrassi.us@US": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "DesignatedSurvivor.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:58:35+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:17:07+00:00"
     },
     "DoctorWhoClassic.us@US": {
       "source": "PlutoTV/us",
-      "programs": 31,
-      "through_utc": "2026-12-09T09:28:00+00:00"
+      "programs": 30,
+      "through_utc": "2026-12-10T12:21:00+00:00"
     },
     "DocumentaryPlus.us@US": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T01:30:56+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:58:44+00:00"
     },
     "DogtheBountyHunter.us@US": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 26,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "DontTellTheBride.uk@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T00:15:24+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:20:03+00:00"
     },
     "DoveChannel.us@SD": {
       "source": "Roku/all",
       "programs": 45,
-      "through_utc": "2026-12-11T18:00:00+00:00"
+      "through_utc": "2026-12-12T21:27:00+00:00"
     },
     "DraftKingsNetwork.us@SD": {
       "source": "Roku/all",
-      "programs": 51,
-      "through_utc": "2026-12-11T19:00:00+00:00"
+      "programs": 42,
+      "through_utc": "2026-12-12T05:00:00+00:00"
     },
     "DryBarComedyPlus.us@SD": {
       "source": "SamsungTVPlus/us",
       "programs": 9,
-      "through_utc": "2026-12-09T01:33:20+00:00"
+      "through_utc": "2026-12-10T04:37:42+00:00"
     },
     "EKeepingUp.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T00:28:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:30:00+00:00"
     },
     "EbonyTVbyLionsgate.us@SD": {
       "source": "Plex/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T01:47:41+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:32:12+00:00"
     },
     "ElectricNow.us@SD": {
-      "source": "Plex/us",
-      "programs": 2,
-      "through_utc": "2026-12-08T21:00:00+00:00"
+      "source": "Roku/all",
+      "programs": 64,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "EntertainmentTonight.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "EstrellaGames.us@SD": {
       "source": "Plex/us",
       "programs": 1,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "through_utc": "2026-12-10T00:00:01+00:00"
     },
     "EstrellaNews.us@SD": {
       "source": "PlutoTV/us",
       "programs": 27,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "EstrellaTV.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 13,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 14,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "F1Channel.ie@US": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T01:22:20+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T04:03:12+00:00"
     },
     "FIFAPlus.uk@UnitedStates": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:05:09+00:00"
-    },
-    "FTFSports.us@SD": {
-      "source": "Plex/us",
       "programs": 1,
-      "through_utc": "2026-12-08T21:30:00+00:00"
+      "through_utc": "2026-12-10T00:17:52+00:00"
     },
     "FailArmy.us@US": {
       "source": "PlutoTV/us",
-      "programs": 26,
-      "through_utc": "2026-12-09T09:05:00+00:00"
+      "programs": 27,
+      "through_utc": "2026-12-10T12:16:00+00:00"
     },
     "FamilyTies.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 27,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 28,
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "Farscape.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:24:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:12:00+00:00"
     },
     "FastTV.us@SD": {
       "source": "PlutoTV/us",
       "programs": 17,
-      "through_utc": "2026-12-09T09:31:36+00:00"
+      "through_utc": "2026-12-10T12:49:32+00:00"
     },
     "FearFactor.us@US": {
       "source": "Roku/all",
       "programs": 72,
-      "through_utc": "2026-12-11T18:10:00+00:00"
+      "through_utc": "2026-12-12T20:48:00+00:00"
     },
     "FilmRiseForensicFiles.us@SD": {
       "source": "Roku/all",
-      "programs": 174,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 175,
+      "through_utc": "2026-12-12T20:10:49+00:00"
     },
     "FlicksofFury.us@SD": {
       "source": "PlutoTV/us",
       "programs": 8,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "through_utc": "2026-12-10T14:00:00+00:00"
     },
     "ForensicFiles.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "ForeverKids.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 30,
-      "through_utc": "2026-12-09T09:22:00+00:00"
+      "programs": 29,
+      "through_utc": "2026-12-10T12:04:00+00:00"
     },
     "FoxSoul.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 10,
-      "through_utc": "2026-12-09T02:21:00+00:00"
+      "programs": 7,
+      "through_utc": "2026-12-10T05:58:00+00:00"
     },
     "FoxWeather.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T17:00:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T17:00:00+00:00"
     },
     "FuboSportsNetwork.us@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T01:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "FunnyAF.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T10:45:10+00:00"
+      "programs": 12,
+      "through_utc": "2026-12-10T12:30:10+00:00"
     },
     "GameShowCentral.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 31,
-      "through_utc": "2026-12-09T09:16:00+00:00"
+      "programs": 32,
+      "through_utc": "2026-12-10T12:17:00+00:00"
     },
     "GarfieldandFriends.us@US": {
       "source": "PlutoTV/us",
-      "programs": 28,
-      "through_utc": "2026-12-09T09:24:00+00:00"
+      "programs": 29,
+      "through_utc": "2026-12-10T12:09:00+00:00"
     },
     "GoTraveler.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-08T23:30:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "GordonRamsaysHellsKitchen.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "GravitasMovies.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T01:06:42+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T01:00:38+00:00"
     },
     "GritXtra.us@SD": {
       "source": "Plex/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "GrjngoWesternMovies.de@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T00:26:48+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:53:27+00:00"
     },
     "Gunsmoke.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "HBCUGOSports.us@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "HSN.us@East": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "HallmarkMoviesMore.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T09:19:33+00:00"
+      "programs": 10,
+      "through_utc": "2026-12-10T12:43:51+00:00"
     },
     "HappyDays.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "HauntTV.ca@SD": {
       "source": "Roku/all",
       "programs": 90,
-      "through_utc": "2026-12-11T17:42:00+00:00"
+      "through_utc": "2026-12-12T20:02:00+00:00"
     },
     "Heartland.us@Web": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "HerSphere.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T00:23:27+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:38:33+00:00"
     },
     "HiYAH.us@SD": {
-      "source": "Roku/all",
-      "programs": 33,
-      "through_utc": "2026-12-11T17:01:15+00:00"
+      "source": "Plex/us",
+      "programs": 1,
+      "through_utc": "2026-12-10T01:32:59+00:00"
     },
     "HistoryHit.uk@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:30:49+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:12:43+00:00"
     },
     "HollyWire.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T01:38:55+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T05:13:53+00:00"
     },
     "HomeMadeNation.us@SD": {
       "source": "Roku/all",
-      "programs": 89,
-      "through_utc": "2026-12-11T17:00:01+00:00"
+      "programs": 82,
+      "through_utc": "2026-12-12T20:24:21+00:00"
     },
     "Homeful.ca@US": {
       "source": "Roku/all",
-      "programs": 87,
-      "through_utc": "2026-12-11T17:30:00+00:00"
+      "programs": 89,
+      "through_utc": "2026-12-12T20:23:00+00:00"
     },
     "Hungry.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T01:29:58+00:00"
+      "programs": 12,
+      "through_utc": "2026-12-10T04:29:58+00:00"
     },
     "IONTV.us@East": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "ImpossibleQuizShow.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:37:54+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:19:18+00:00"
     },
     "InkMaster.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "IronChef.us@US": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:38:16+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:19:40+00:00"
     },
     "JerseyShore.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "JewelryTV.us@SD": {
       "source": "Roku/all",
-      "programs": 43,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 44,
+      "through_utc": "2026-12-12T21:00:00+00:00"
     },
     "JohnnyCarsonTV.us@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:05:46+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:47:50+00:00"
     },
     "Journy.us@SD": {
       "source": "Plex/us",
-      "programs": 10,
-      "through_utc": "2026-12-09T00:20:21+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T00:12:47+00:00"
     },
     "JudgeFaith.us@SD": {
       "source": "Plex/us",
-      "programs": 13,
-      "through_utc": "2026-12-09T00:14:00+00:00"
+      "programs": 5,
+      "through_utc": "2026-12-10T00:11:00+00:00"
     },
     "JudgeNosey.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "JustforLaughsGags.us@SD": {
       "source": "Plex/us",
-      "programs": 9,
-      "through_utc": "2026-12-08T23:59:11+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T00:20:20+00:00"
     },
     "KartoonChannel.us@SD": {
       "source": "PlutoTV/us",
       "programs": 29,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:19:00+00:00"
     },
     "KevinHartsLOLNetwork.us@SD": {
       "source": "Plex/us",
       "programs": 1,
-      "through_utc": "2026-12-09T00:07:28+00:00"
+      "through_utc": "2026-12-10T00:20:24+00:00"
     },
     "KidsFlix.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-08T23:28:14+00:00"
-    },
-    "LATV.us@SD": {
-      "source": "Plex/us",
       "programs": 1,
-      "through_utc": "2026-12-08T20:00:00+00:00"
+      "through_utc": "2026-12-09T23:28:14+00:00"
     },
     "LEGOKidsTV.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 34,
-      "through_utc": "2026-12-09T09:08:00+00:00"
+      "programs": 31,
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "LawCrime.us@SD": {
       "source": "Roku/all",
-      "programs": 96,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 89,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "LittleStarsUniverse.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 28,
-      "through_utc": "2026-12-09T09:11:00+00:00"
+      "programs": 29,
+      "through_utc": "2026-12-10T12:19:00+00:00"
     },
     "LiveNOWfromFOX.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T15:00:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T19:00:00+00:00"
     },
     "Localish.us@SD": {
       "source": "Roku/all",
       "programs": 139,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "LogoPlutoTV.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "programs": 11,
+      "through_utc": "2026-12-10T14:00:00+00:00"
     },
     "LoneStar.us@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "LoveHipHop.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "LoveNatureenEspanol.us@SD": {
       "source": "Roku/all",
-      "programs": 74,
-      "through_utc": "2026-12-11T17:47:00+00:00"
+      "programs": 76,
+      "through_utc": "2026-12-12T20:40:00+00:00"
     },
     "LovePets.ca@US": {
       "source": "Plex/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T00:27:23+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T00:07:15+00:00"
     },
     "LoveThyNeighbor.us@SD": {
       "source": "Plex/us",
-      "programs": 12,
-      "through_utc": "2026-12-09T00:17:53+00:00"
+      "programs": 5,
+      "through_utc": "2026-12-10T00:21:09+00:00"
     },
     "LuckyDog.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T01:31:50+00:00"
+      "programs": 14,
+      "through_utc": "2026-12-10T04:14:22+00:00"
     },
     "MLB.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T14:55:54+00:00"
+      "programs": 7,
+      "through_utc": "2026-12-10T16:40:54+00:00"
     },
     "MST3K.us@US": {
       "source": "PlutoTV/us",
-      "programs": 11,
-      "through_utc": "2026-12-09T10:30:00+00:00"
+      "programs": 9,
+      "through_utc": "2026-12-10T13:30:00+00:00"
     },
     "MTVBiggestPop.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "MTVPlutoTV.us@US": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 25,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "MTVSpankinNew.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "MTVenEspanol.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 13,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 14,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "MadeInHollywood.us@SD": {
       "source": "Plex/us",
       "programs": 1,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "MagellanTVNow.us@SD": {
       "source": "SamsungTVPlus/us",
       "programs": 7,
-      "through_utc": "2026-12-09T01:42:24+00:00"
+      "through_utc": "2026-12-10T04:25:55+00:00"
     },
     "Matlock.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "MaverickBlackCinema.us@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:22:18+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T02:03:40+00:00"
     },
     "MidnightPulp.us@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:55:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:58:00+00:00"
     },
     "MidsomerMurders.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 9,
+      "through_utc": "2026-12-10T13:30:00+00:00"
     },
     "MissionImpossible.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "Misteriossinresolver.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 15,
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "MoreTVDrama.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "MoreTVSitcoms.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "MovieSphere.us@US": {
-      "source": "Plex/us",
-      "programs": 1,
-      "through_utc": "2026-12-08T21:16:48+00:00"
+      "source": "Roku/all",
+      "programs": 37,
+      "through_utc": "2026-12-12T22:16:00+00:00"
     },
     "MyTimeMovieNetworkEast.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T00:10:46+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T00:15:33+00:00"
     },
     "NBCComedyVault.us@SD": {
       "source": "Roku/all",
       "programs": 180,
-      "through_utc": "2026-12-11T17:14:00+00:00"
+      "through_utc": "2026-12-12T20:15:00+00:00"
     },
     "NBCLX.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T01:31:00+00:00"
+      "programs": 15,
+      "through_utc": "2026-12-10T04:30:00+00:00"
     },
     "NBCNewsNOW.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 17,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "NBCSportsNOW.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "NEWKMOVIES.us@SD": {
       "source": "Plex/us",
       "programs": 2,
-      "through_utc": "2026-12-09T00:26:55+00:00"
+      "through_utc": "2026-12-10T01:32:30+00:00"
     },
     "NEWKPOP.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T00:22:37+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:04:28+00:00"
     },
     "NFLChannel.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T09:36:00+00:00"
+      "programs": 12,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "NHRATV.us@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:30:00+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-09T23:00:00+00:00"
     },
     "Naruto.us@US": {
       "source": "PlutoTV/us",
-      "programs": 11,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 28,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "NashBridges.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:41:06+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:40:32+00:00"
     },
     "News12NewYork.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "Newsmax2.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T14:00:00+00:00"
     },
     "NewsmaxTV.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T02:00:00+00:00"
+      "programs": 8,
+      "through_utc": "2026-12-10T05:00:00+00:00"
     },
     "NickJrPlutoTV.us@US": {
       "source": "PlutoTV/us",
-      "programs": 33,
-      "through_utc": "2026-12-09T09:17:00+00:00"
+      "programs": 35,
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "NickelodeonPlutoTV.us@SD": {
       "source": "PlutoTV/us",
       "programs": 33,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "NinjaKidzTV.us@SD": {
       "source": "Roku/all",
-      "programs": 129,
-      "through_utc": "2026-12-11T17:31:12+00:00"
+      "programs": 126,
+      "through_utc": "2026-12-12T20:25:18+00:00"
     },
     "Nosey.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "Novelisima.us@SD": {
       "source": "Plex/us",
       "programs": 1,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "OANPlus.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "OuterSphere.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T00:23:50+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T00:17:54+00:00"
     },
     "OutsideTV.us@SD": {
       "source": "Plex/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "PBRRidePass.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T11:02:00+00:00"
+      "programs": 13,
+      "through_utc": "2026-12-10T14:09:14+00:00"
     },
     "PBSAntiquesRoadshow.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 21,
-      "through_utc": "2026-12-09T09:16:00+00:00"
+      "programs": 15,
+      "through_utc": "2026-12-10T12:58:00+00:00"
     },
     "PBSNature.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T09:58:00+00:00"
+      "through_utc": "2026-12-10T12:46:00+00:00"
     },
     "PBSRetro.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-08T21:02:37+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T00:10:13+00:00"
     },
     "PBSTravel.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T00:12:42+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-09T23:55:48+00:00"
     },
     "PGATour.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 12,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 11,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "Pac12Insider.us@SD": {
       "source": "Plex/us",
       "programs": 2,
-      "through_utc": "2026-12-08T22:30:00+00:00"
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "ParamountMovieChannel.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "programs": 8,
+      "through_utc": "2026-12-10T15:45:00+00:00"
     },
     "ParamountPlusPicks.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 25,
-      "through_utc": "2026-12-09T09:56:00+00:00"
+      "programs": 17,
+      "through_utc": "2026-12-10T12:43:00+00:00"
     },
     "PeopleAreAwesome.us@SD": {
       "source": "Plex/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T00:11:09+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T00:31:09+00:00"
     },
     "PerryMason.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "PlutoTVAction.us@US": {
       "source": "PlutoTV/us",
       "programs": 7,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "through_utc": "2026-12-10T14:45:00+00:00"
     },
     "PlutoTVAdventure.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "PlutoTVAnime.us@US": {
       "source": "PlutoTV/us",
       "programs": 27,
-      "through_utc": "2026-12-09T09:00:24+00:00"
+      "through_utc": "2026-12-10T12:00:24+00:00"
     },
     "PlutoTVAnimeMovies.us@SD": {
       "source": "PlutoTV/us",
       "programs": 8,
-      "through_utc": "2026-12-09T10:45:00+00:00"
+      "through_utc": "2026-12-10T13:30:00+00:00"
     },
     "PlutoTVCars.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 19,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 20,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "PlutoTVCineComedia.us@US": {
       "source": "PlutoTV/us",
       "programs": 8,
-      "through_utc": "2026-12-09T11:45:00+00:00"
+      "through_utc": "2026-12-10T14:00:00+00:00"
     },
     "PlutoTVComedy.us@US": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 8,
+      "through_utc": "2026-12-10T14:00:00+00:00"
     },
     "PlutoTVCompetition.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 19,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 21,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "PlutoTVCrimeDrama.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "PlutoTVCrimeMovies.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T16:15:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T18:00:00+00:00"
     },
     "PlutoTVCultFilms.us@US": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T10:45:01+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T13:00:01+00:00"
     },
     "PlutoTVDrama.us@US": {
       "source": "PlutoTV/us",
       "programs": 6,
-      "through_utc": "2026-12-09T13:00:00+00:00"
+      "through_utc": "2026-12-10T15:45:00+00:00"
     },
     "PlutoTVElReinoInfantil.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 26,
-      "through_utc": "2026-12-09T09:02:00+00:00"
+      "programs": 27,
+      "through_utc": "2026-12-10T12:25:00+00:00"
     },
     "PlutoTVFantastic.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T14:30:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T17:00:00+00:00"
     },
     "PlutoTVGameShows.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "PlutoTVHistory.us@US": {
       "source": "PlutoTV/us",
       "programs": 18,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "PlutoTVHometownDrama.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "PlutoTVHorror.us@US": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "PlutoTVIcons.us@SD": {
       "source": "PlutoTV/us",
       "programs": 6,
-      "through_utc": "2026-12-09T11:30:00+00:00"
+      "through_utc": "2026-12-10T13:15:00+00:00"
     },
     "PlutoTVLives.us@US": {
       "source": "PlutoTV/us",
       "programs": 17,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "PlutoTVMilitary.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T09:00:02+00:00"
+      "programs": 14,
+      "through_utc": "2026-12-10T12:00:02+00:00"
     },
     "PlutoTVNovelas.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "PlutoTVParanormal.us@US": {
       "source": "PlutoTV/us",
-      "programs": 18,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 19,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "PlutoTVReaction.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T15:00:00+00:00"
     },
     "PlutoTVReality.us@US": {
       "source": "PlutoTV/us",
-      "programs": 24,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 23,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "PlutoTVRomance.us@US": {
       "source": "PlutoTV/us",
       "programs": 7,
-      "through_utc": "2026-12-09T10:15:00+00:00"
+      "through_utc": "2026-12-10T15:00:00+00:00"
     },
     "PlutoTVSciFi.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "PlutoTVScience.us@US": {
       "source": "PlutoTV/us",
-      "programs": 19,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 22,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "PlutoTVSpotlight.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T11:30:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T13:45:00+00:00"
     },
     "PlutoTVStaffPicks.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T11:15:00+00:00"
+      "programs": 8,
+      "through_utc": "2026-12-10T15:00:00+00:00"
     },
     "PlutoTVTerror.us@SD": {
       "source": "PlutoTV/us",
       "programs": 8,
-      "through_utc": "2026-12-09T12:15:00+00:00"
+      "through_utc": "2026-12-10T13:15:00+00:00"
     },
     "PlutoTVTheTwilightZone.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 12,
-      "through_utc": "2026-12-09T10:15:00+00:00"
+      "programs": 28,
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "PlutoTVThrillers.us@US": {
       "source": "PlutoTV/us",
       "programs": 6,
-      "through_utc": "2026-12-09T13:00:06+00:00"
+      "through_utc": "2026-12-10T16:30:06+00:00"
     },
     "PlutoTVTrendingNow.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T13:45:00+00:00"
+      "programs": 7,
+      "through_utc": "2026-12-10T15:45:00+00:00"
     },
     "PlutoTVTrueCrime.us@US": {
       "source": "PlutoTV/us",
-      "programs": 18,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 21,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "PlutoTVWesterns.us@US": {
       "source": "PlutoTV/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T13:30:04+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T13:45:04+00:00"
     },
     "PokerGo.us@US": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 13,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "PopularScience.us@SD": {
       "source": "Plex/us",
-      "programs": 2,
-      "through_utc": "2026-12-09T01:33:19+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T01:16:18+00:00"
     },
     "Portlandia.us@SD": {
       "source": "Plex/us",
-      "programs": 11,
-      "through_utc": "2026-12-09T00:25:49+00:00"
+      "programs": 5,
+      "through_utc": "2026-12-10T00:22:01+00:00"
     },
     "PowerNationTV.us@SD": {
       "source": "PlutoTV/us",
       "programs": 33,
-      "through_utc": "2026-12-09T09:04:00+00:00"
+      "through_utc": "2026-12-10T12:24:00+00:00"
     },
     "PursuitUP.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-08T23:30:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "QVC.us@SD": {
       "source": "Roku/all",
-      "programs": 53,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 49,
+      "through_utc": "2026-12-12T22:00:00+00:00"
     },
     "QVC2.us@SD": {
       "source": "Roku/all",
-      "programs": 38,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 36,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "RainbowRuby.us@SD": {
       "source": "Roku/all",
-      "programs": 165,
-      "through_utc": "2026-12-11T17:10:41+00:00"
+      "programs": 166,
+      "through_utc": "2026-12-12T20:08:32+00:00"
     },
     "RealAmericasVoice.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T03:00:00+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T05:00:00+00:00"
     },
     "RealWild.uk@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-08T23:15:44+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:19:48+00:00"
     },
     "RedBullTV.at@US": {
       "source": "Roku/all",
-      "programs": 105,
-      "through_utc": "2026-12-11T17:24:16+00:00"
+      "programs": 103,
+      "through_utc": "2026-12-12T20:36:44+00:00"
     },
     "RetroCrush.us@SD": {
       "source": "Plex/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "RevandRoll.us@SD": {
       "source": "Roku/all",
-      "programs": 177,
-      "through_utc": "2026-12-11T17:09:04+00:00"
+      "programs": 178,
+      "through_utc": "2026-12-12T20:18:56+00:00"
     },
     "Revry.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T10:15:00+00:00"
+      "programs": 17,
+      "through_utc": "2026-12-10T13:40:00+00:00"
     },
     "RevryLatinX.us@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T00:28:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:09:00+00:00"
     },
     "RiffTrax.us@US": {
       "source": "PlutoTV/us",
-      "programs": 10,
-      "through_utc": "2026-12-09T10:00:36+00:00"
+      "programs": 9,
+      "through_utc": "2026-12-10T13:00:36+00:00"
     },
     "RuntimeEspanol.us@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T01:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:15:00+00:00"
     },
     "RyanandFriends.us@SD": {
       "source": "PlutoTV/us",
       "programs": 17,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "SNLVault.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:12:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:14:00+00:00"
     },
     "SPEEDVISION.us@SD": {
       "source": "Plex/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T00:00:05+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:00:05+00:00"
     },
     "SamsungWildlife.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 13,
-      "through_utc": "2026-12-09T02:06:26+00:00"
+      "programs": 9,
+      "through_utc": "2026-12-10T04:44:57+00:00"
     },
     "ScrippsNews.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 16,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "ShemarooBollywood.us@SD": {
       "source": "Plex/us",
-      "programs": 2,
-      "through_utc": "2026-12-09T01:14:20+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T00:00:52+00:00"
     },
     "SmithsonianChannelSelects.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T12:45:00+00:00"
     },
     "SonyCanalNovelas.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T01:52:36+00:00"
+      "programs": 7,
+      "through_utc": "2026-12-10T04:17:29+00:00"
     },
     "SpikeOutdoors.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "SpikePlutoTV.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 21,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 23,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "SportsGrid.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T01:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T01:00:00+00:00"
     },
     "Stadium.us@SD": {
       "source": "Plex/us",
-      "programs": 2,
-      "through_utc": "2026-12-09T01:00:00+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T02:00:00+00:00"
     },
     "StarTrek.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "StoriesbyAMC.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T00:47:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:48:00+00:00"
     },
     "SuperSimpleSongs.us@SD": {
       "source": "Roku/all",
-      "programs": 117,
-      "through_utc": "2026-12-11T17:23:35+00:00"
+      "programs": 108,
+      "through_utc": "2026-12-12T20:12:45+00:00"
     },
     "Survivor.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 13,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 14,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "SwerveSports.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 10,
-      "through_utc": "2026-12-09T09:20:09+00:00"
+      "programs": 11,
+      "through_utc": "2026-12-10T12:12:06+00:00"
     },
     "TGJunior.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 11,
-      "through_utc": "2026-12-09T01:30:00+00:00"
+      "programs": 10,
+      "through_utc": "2026-12-10T05:00:00+00:00"
     },
     "TODAYAllDay.us@SD": {
       "source": "PlutoTV/us",
       "programs": 21,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TVLandDrama.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "TVLandSitcoms.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "Tastemade.us@US": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T02:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T02:00:00+00:00"
     },
     "TastemadeTravel.us@SD": {
       "source": "Roku/all",
       "programs": 106,
-      "through_utc": "2026-12-11T17:04:00+00:00"
+      "through_utc": "2026-12-12T20:32:00+00:00"
     },
     "TeenMom.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "TelemundoAlDia.us@HD": {
       "source": "Plex/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "TelemundoTelenovelasClasicas.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "TennisChannel.us@Plus2": {
       "source": "PlutoTV/us",
       "programs": 7,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "through_utc": "2026-12-10T14:30:00+00:00"
     },
     "TheAddamsFamily.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TheAmazingRace.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 10,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TheAndyGriffithShow.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TheAsylum.us@US": {
       "source": "SamsungTVPlus/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T01:20:30+00:00"
+      "programs": 6,
+      "through_utc": "2026-12-10T05:22:47+00:00"
     },
     "TheBobRossChannel.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TheCarolBurnettShow.us@SD": {
       "source": "Plex/us",
-      "programs": 8,
-      "through_utc": "2026-12-09T00:19:32+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T01:08:21+00:00"
     },
     "TheChallenge.us@SD": {
       "source": "PlutoTV/us",
       "programs": 13,
-      "through_utc": "2026-12-09T09:45:00+00:00"
+      "through_utc": "2026-12-10T13:15:00+00:00"
     },
     "TheConners.us@SD": {
       "source": "Plex/us",
-      "programs": 11,
-      "through_utc": "2026-12-09T00:05:32+00:00"
+      "programs": 5,
+      "through_utc": "2026-12-10T00:22:20+00:00"
     },
     "TheDesignNetwork.us@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-08T23:30:00+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "TheFirstTV.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 16,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 15,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "TheGrahamNortonShow.uk@SD": {
       "source": "Plex/us",
-      "programs": 7,
-      "through_utc": "2026-12-09T00:06:50+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:32:11+00:00"
     },
     "TheHillTV.us@SD": {
       "source": "Roku/all",
-      "programs": 60,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 66,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "TheJamieOliverChannel.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 24,
-      "through_utc": "2026-12-09T09:19:00+00:00"
+      "programs": 25,
+      "through_utc": "2026-12-10T12:55:00+00:00"
     },
     "TheJudgeJudyChannel.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TheLoveBoat.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 13,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TheNewDetectives.us@US": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "ThePetCollective.us@US": {
       "source": "PlutoTV/us",
-      "programs": 22,
-      "through_utc": "2026-12-09T09:16:00+00:00"
+      "programs": 23,
+      "through_utc": "2026-12-10T12:29:00+00:00"
     },
     "ThePriceIsRight.us@HD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "ThePriceIsRightTheBarkerEra.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "TheRifleman.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TheWalkingDeadUniverse.us@SD": {
       "source": "PlutoTV/us",
       "programs": 16,
-      "through_utc": "2026-12-09T09:51:00+00:00"
+      "through_utc": "2026-12-10T12:40:00+00:00"
     },
     "TheWalkingDeadenEspanol.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 16,
-      "through_utc": "2026-12-09T09:31:00+00:00"
+      "programs": 15,
+      "through_utc": "2026-12-10T12:40:00+00:00"
     },
     "ThisOldHouse.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "ThreesCompany.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TinyHouseNation.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 18,
-      "through_utc": "2026-12-09T09:21:00+00:00"
+      "programs": 20,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "ToonGoggles.us@SD": {
-      "source": "Plex/us",
-      "programs": 2,
-      "through_utc": "2026-12-08T22:30:00+00:00"
+      "source": "SamsungTVPlus/us",
+      "programs": 12,
+      "through_utc": "2026-12-10T04:30:00+00:00"
     },
     "Tosh0.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "TotallyTurtles.us@US": {
       "source": "PlutoTV/us",
       "programs": 30,
-      "through_utc": "2026-12-09T09:27:00+00:00"
+      "through_utc": "2026-12-10T12:18:00+00:00"
     },
     "TribecaChannel.us@SD": {
       "source": "Plex/us",
+      "programs": 1,
+      "through_utc": "2026-12-10T00:38:27+00:00"
+    },
+    "TrueHistory.us@SD": {
+      "source": "Plex/us",
       "programs": 3,
-      "through_utc": "2026-12-09T00:21:31+00:00"
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "USATODAY.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:30:26+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-09T23:30:26+00:00"
     },
     "Unbeaten.us@SD": {
       "source": "Plex/us",
       "programs": 2,
-      "through_utc": "2026-12-09T00:02:00+00:00"
+      "through_utc": "2026-12-09T23:52:31+00:00"
     },
     "Unidentified.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T01:44:17+00:00"
+      "programs": 7,
+      "through_utc": "2026-12-10T04:26:55+00:00"
     },
     "UniversalCrime.us@East": {
       "source": "PlutoTV/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T09:43:00+00:00"
+      "programs": 8,
+      "through_utc": "2026-12-10T12:11:00+00:00"
     },
     "UnsolvedMysteries.us@US": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T09:15:00+00:00"
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "VICETV.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T02:36:00+00:00"
+      "programs": 4,
+      "through_utc": "2026-12-10T07:25:00+00:00"
     },
     "VenevisionInternacional.ve@SD": {
       "source": "Roku/all",
       "programs": 47,
-      "through_utc": "2026-12-11T18:00:00+00:00"
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "Vevo2K.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 12,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 11,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "Vevo70s.us@SD": {
       "source": "PlutoTV/us",
       "programs": 11,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "Vevo80s.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "Vevo90s.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 14,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "programs": 12,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "VevoCountry.us@SD": {
       "source": "PlutoTV/us",
       "programs": 11,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "VevoHipHop.us@SD": {
       "source": "Roku/all",
-      "programs": 70,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 66,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "VevoLatino.us@SD": {
       "source": "Roku/all",
-      "programs": 53,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 51,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "VevoPop.us@SD": {
       "source": "PlutoTV/us",
       "programs": 11,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "VevoRB.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "programs": 14,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "VevoRetroRock.us@SD": {
       "source": "PlutoTV/us",
       "programs": 14,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "VevoTrueSchoolHipHop.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 13,
-      "through_utc": "2026-12-09T11:00:00+00:00"
+      "programs": 11,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "WBTV641.us@HD": {
       "source": "Roku/all",
-      "programs": 115,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 118,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "WaypointTV.us@SD": {
       "source": "Plex/us",
-      "programs": 10,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:00:02+00:00"
     },
     "WeatherNation.us@SD": {
       "source": "Roku/all",
-      "programs": 35,
-      "through_utc": "2026-12-11T17:00:00+00:00"
+      "programs": 36,
+      "through_utc": "2026-12-12T21:00:00+00:00"
     },
     "WeatherSpy.us@SD": {
       "source": "Plex/us",
-      "programs": 9,
-      "through_utc": "2026-12-09T00:09:25+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:01:25+00:00"
     },
     "WesternTV.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:15:00+00:00"
     },
     "WildNOut.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 27,
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "WillowSports.us@SD": {
-      "source": "Plex/us",
-      "programs": 2,
-      "through_utc": "2026-12-08T21:00:00+00:00"
+      "source": "Roku/all",
+      "programs": 71,
+      "through_utc": "2026-12-12T20:00:00+00:00"
     },
     "WipeoutXtra.us@SD": {
       "source": "Plex/us",
-      "programs": 5,
-      "through_utc": "2026-12-09T01:07:48+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:05:58+00:00"
     },
     "Wired2FishTV.us@SD": {
       "source": "Plex/us",
-      "programs": 6,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 1,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "WomensSportsNetwork.us@SD": {
       "source": "PlutoTV/us",
-      "programs": 13,
-      "through_utc": "2026-12-09T10:59:59+00:00"
+      "programs": 12,
+      "through_utc": "2026-12-10T13:05:08+00:00"
     },
     "WorldPokerTour.us@US": {
       "source": "PlutoTV/us",
-      "programs": 16,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "programs": 27,
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "WuTangCollection.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-09T00:42:51+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-10T00:54:40+00:00"
     },
     "XploreTV.us@SD": {
       "source": "SamsungTVPlus/us",
-      "programs": 15,
-      "through_utc": "2026-12-09T01:26:16+00:00"
-    },
-    "YahooFinance.us@SD": {
-      "source": "Plex/us",
-      "programs": 1,
-      "through_utc": "2026-12-08T22:00:00+00:00"
+      "programs": 16,
+      "through_utc": "2026-12-10T04:25:39+00:00"
     },
     "YoMTV.us@SD": {
       "source": "PlutoTV/us",
       "programs": 15,
-      "through_utc": "2026-12-09T10:00:00+00:00"
+      "through_utc": "2026-12-10T13:00:00+00:00"
     },
     "YuGiOh.us@SD": {
       "source": "PlutoTV/us",
       "programs": 28,
-      "through_utc": "2026-12-09T09:30:00+00:00"
+      "through_utc": "2026-12-10T12:30:00+00:00"
     },
     "beINSPORTSXTRA.us@SD": {
       "source": "Plex/us",
-      "programs": 4,
-      "through_utc": "2026-12-09T00:00:00+00:00"
+      "programs": 3,
+      "through_utc": "2026-12-10T00:00:00+00:00"
     },
     "beINSPORTSXTRAenEspanol.us@SD": {
       "source": "Plex/us",
-      "programs": 3,
-      "through_utc": "2026-12-08T23:00:00+00:00"
+      "programs": 2,
+      "through_utc": "2026-12-09T23:30:00+00:00"
     }
   },
   "unmatched_ids": [
     "00sReplay.us@SD",
-    "24HourFreeMovies.us@SD",
     "30ADarcizzleOffshore.us@SD",
     "30AGeorgiaHollywoodReview.us@SD",
     "30AGolfKingdom.us@SD",
@@ -2112,6 +2101,7 @@
     "Binge.us@SD",
     "BizTV.us@SD",
     "BlackFamilySitcoms.us@SD",
+    "BloombergOriginals.us@SD",
     "BloombergOriginals.us@US",
     "BloombergTV.us@LiveEvent",
     "BloombergTV.us@PoliticsLiveEvent",
@@ -2314,6 +2304,7 @@
     "FMHMovies.us@SD",
     "FNX.us@KVCRDT",
     "FNX.us@SD",
+    "FTFSports.us@SD",
     "FX.us@East",
     "FairgroundAICreatorTV.us@SD",
     "FaithTV.us@SD",
@@ -2495,6 +2486,7 @@
     "KidsMovieClub.us@SD",
     "LA36.us@SD",
     "LACityView35.us@SD",
+    "LATV.us@SD",
     "LBCInternational.lb@SD",
     "LGTV.us@SD",
     "LIVExLIVE.us@SD",
@@ -2560,6 +2552,7 @@
     "MTV.us@East",
     "MTVFlowLatino.us@SD",
     "MTVLive.us@SD",
+    "MaEzerSemayTV.us@SD",
     "MaawjTV.af@SD",
     "MadDogandMerrill.us@SD",
     "MagnificentMoviesNetwork.us@SD",
@@ -2972,7 +2965,6 @@
     "ToughJobs.us@SD",
     "TrueCrimeNetwork.us@SD",
     "TrueCrimeNow.us@SD",
-    "TrueHistory.us@SD",
     "TurismoHD.do@HD",
     "TyCSportsUSA.ar@SD",
     "UCTV.us@SD",
@@ -3044,6 +3036,7 @@
     "WorldHarvestTV.us@SD",
     "XFCTV.us@SD",
     "YTATV.us@SD",
+    "YahooFinance.us@SD",
     "YesNetwork.us@SD",
     "YouDotGov.us@SD",
     "YoungHollywood.us@SD",
